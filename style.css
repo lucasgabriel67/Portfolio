@@ -1,0 +1,336 @@
+/* Geral */
+
+:root{
+  --color-red: #e3646e;
+  --color-purple: #bb72e9;
+  --color-blue: #3996db;
+  --color-green: #82bc4f;
+  --color-yellow: #eabd5f;
+  --color-100: #e2e4e9;
+  --color-200:#c0c4ce;
+  --color-300: #878ea1;
+  --color-400: #292c34;
+  --color-500: #16181d;
+  --color-600: #0d0e11;
+  --font-family-Asap: "Asap", sans-serif;
+  --font-family-Inconsolata: "Inconsolata", monospace;
+  --font-family-MavenPro: "Maven Pro", sans-serif;
+  --Title-lg: bold 56px/120% var(--font-family-Asap);
+  --Title-md : bold 24px/120% var(--font-family-Asap);
+  --Title-sm: bold 16px/120% var(--font-family-Asap);
+  --Text-Subtitle: 400 20px/120% var(--font-family-Inconsolata);
+  --Text-md: 400 16px/140% var(--font-family-MavenPro);
+  --Text-sm: 400 14px/140% var(--font-family-MavenPro);
+
+
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html{
+  font-size: 62.5%;
+}
+
+.container-home{
+  background-image: url(assets/Imagens/Background_Intro.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 50%;
+  height: 100vh;
+  padding-top: 12rem;
+  width: 100%;
+}
+
+span{
+  color: var(--color-red);
+}
+
+h1{
+  font: var(--Title-lg);
+  color: var(--color-100);
+}
+
+h2{
+  font: var(--Title-md);
+  color: var(--color-100);
+}
+
+h3{
+  font: var(--Title-sm);
+  color: var(--color-100);
+}
+
+p{
+  font: var(--Text-sm);
+  color: var(--color-200);
+}
+
+a{
+  color: var(--color-200);
+  font: var(--Text-md);
+  text-decoration: none;
+}
+
+/* Home */
+
+.img-avatar{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 5.6rem;
+}
+
+ .p-01{
+  font: var(--Text-Subtitle);
+  color: var(--color-200);
+}
+
+
+
+.div-Hellow-World{
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  padding-bottom: 2rem;
+}
+
+.p-02{
+  font: var(--Text-sm);
+  color: var(--color-300);
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-bottom: 8rem;
+}
+
+
+.div-stack-01{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  background-color: var(--color-400);
+  width: 11.4rem;
+  height: 4rem;
+  border-radius: 2rem;
+}
+
+.div-stack-02{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  background-color: var(--color-400);
+  width: 10.5rem;
+  height: 4rem;
+  border-radius: 2rem;
+}
+
+.div-stack-03{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  background-color: var(--color-400);
+  width: 9.2rem;
+  height: 4rem;
+  border-radius: 2rem;
+}
+
+.div-stack-04{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  background-color: var(--color-400);
+  width: 13.8rem;
+  height: 4rem;
+  border-radius: 2rem;
+}
+
+.div-stack-05{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  background-color: var(--color-400);
+  width: 10.6rem;
+  height: 4rem;
+  border-radius: 2rem;
+}
+
+.div-stack-06{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  background-color: var(--color-400);
+  width: 11.9rem;
+  height: 4rem;
+  border-radius: 2rem;
+}
+
+.container-stack{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.6rem;
+}
+
+.div-gap-stack{
+  display: flex;
+  flex-flow: column;
+  gap: 17rem;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Projetos */
+.container-projetos{
+  background-color: var(--color-500);
+  width: 100vw;
+  height: 100vh;
+}
+
+.p-04{
+  font: var(--Text-Subtitle);
+  color: var(--color-red);
+}
+
+.div-trabalho{
+  display: flex;
+  flex-flow: column;
+  gap: 0.8rem;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 5.6rem;
+}
+
+.div-projetos{
+  display: flex;
+  gap: 2rem;
+  flex-flow: column;
+  padding-bottom: 2.4rem;
+
+
+}
+
+.div-01{
+  display: flex;
+  gap: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 2.4rem;
+}
+
+.div-02{
+  display: flex;
+  gap: 2.4rem;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.div-container-projetos{
+  display: flex;
+  flex-flow: column;
+}
+
+/* Como posso ajudar */
+
+.p-10{
+  font: var(--Text-Subtitle);
+  color: var(--color-red);
+}
+
+.div-servicos{
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  padding-top: 8.8rem;
+}
+
+
+.container-comoajudar{
+  background-color: var(--color-500);
+  width: 100vw;
+  /* height: 4.8rem; */
+}
+
+.img-servicos{
+  width: 4.8rem;
+}
+
+.div-websites{
+  display: flex;
+  flex-flow: column;
+  width: 280px;
+  height: 155px; 
+}
+
+.div-comoajudar{
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ padding-top: 5.6rem;
+}
+
+/* Contato */
+.container-contato{
+  background-image: url(assets/Imagens/Background_Contacts.png);
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+}
+
+
+.p-contato{
+  font: var(--Text-Subtitle);
+  color: var(--color-purple);
+}
+
+.div-gostoutrabalho{
+  display: flex;
+  flex-flow: column;
+  gap: 0.8rem;
+  padding-top: 12.8rem;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 4.8rem;
+}
+
+.div-social{
+  display: flex;
+  background-color: var(--color-400);
+  width: 400px;
+  height: 68px;
+  border-radius: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  padding-inline: 2rem;
+
+}
+
+.div-linkedin{
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.div-redessociais{
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.6rem;
+}
